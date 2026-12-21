@@ -611,6 +611,7 @@ Ongoing DSA prep repository
 | [0577-employee-bonus](https://github.com/fionakaushik/DSA-practice/tree/main/0577-employee-bonus/) | Easy |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/fionakaushik/DSA-practice/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0595-big-countries](https://github.com/fionakaushik/DSA-practice/tree/main/0595-big-countries/) | Easy |
+| [1158-market-analysis-i](https://github.com/fionakaushik/DSA-practice/tree/main/1158-market-analysis-i/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
